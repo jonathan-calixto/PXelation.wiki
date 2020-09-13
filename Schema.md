@@ -30,6 +30,7 @@
 * index on title
 * index on photographer_id
 * photographer_id references users
+* gallery_id references galleries
 
 ### Follows
 
