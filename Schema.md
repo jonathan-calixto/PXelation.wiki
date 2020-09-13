@@ -1,4 +1,4 @@
-### users
+### Users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### photos
+### Photos
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -30,7 +30,7 @@
 * index on photographer_id
 * photographer_id references users
 
-### follows
+### Follows
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -43,7 +43,7 @@
 * user_id references users
 * follower_id references users
 
-### comments
+### Comments
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -58,7 +58,7 @@
 * index on photo_id
 * index on commenter_id
 
-### likes
+### Likes
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
