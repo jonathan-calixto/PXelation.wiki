@@ -85,3 +85,38 @@
 
 * photo_id references photos
 * index on photo_id
+
+### User Profiles
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| user_id      | integer   | not null, indexed, foreign key |
+| photo_id     | integer   | not null, indexed, foreign key |
+| gallery_id   | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* user_id references users
+* photo_id references photos
+* gallery_id references galleries
+* index on user_id
+* index on photo_id
+* index on gallery_id
+
+### Galleries
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| title        | string    | not null, indexed, unique      |
+| photo_id     | integer   | not null, indexed, foreign key |
+| owner_id     | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* photo_id references photos
+* owner_id references users
+* index on title, unique: true
+* index on photo_id
+* index on owner_id
