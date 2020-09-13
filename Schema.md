@@ -22,6 +22,7 @@
 | title           | string    | not null, indexed              |
 | description     | string    | optional                       |
 | location        | string    | optional                       |
+| gallery_id      | integer   | optional                       |
 | photographer_id | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
@@ -110,12 +111,10 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | title        | string    | not null, indexed, unique      |
-| photo_id     | integer   | not null, indexed, foreign key |
 | owner_id     | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-* photo_id references photos
 * owner_id references users
 * index on title, unique: true
 * index on photo_id
