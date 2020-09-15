@@ -1,6 +1,6 @@
 ```{
  entities: {
-    users: {
+      users: {
       1: {
         id: 1,
         username: "nathan0922",
