@@ -4,15 +4,16 @@ GET / StaticPagesController#root
 ```
 ## Users
 ```
-GET /api/users - 'shows the users information'
-GET /api/users/followers - 'sends a request for all users following the current_user'
-GET /api/users/follows - 'sends a request for all users that the current_user is following'
-POST /api/users - 'sends a request to create a new user'
+* GET /api/users - 'shows the users information'
+* GET /api/users/followers - 'sends a request for all users following the current_user'
+* GET /api/users/follows - 'sends a request for all users that the current_user is following'
+* GET /api/users/galleries - 'send a request for all galleries belonging to the current_user'
+* POST /api/users - 'sends a request to create a new user'
 ```
 ## Session
 ```
-POST /api/session - log in route
-DELETE /api/session - log out route
+* POST /api/session - log in route
+* DELETE /api/session - log out route
 ```
 ## Photos
 ```
