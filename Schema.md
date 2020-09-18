@@ -34,13 +34,13 @@
 
 ### Follows
 
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| user_id      | integer   | not null, indexed, foreign_key |
-| follower_id  | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| photographer_id  | integer   | not null, indexed, foreign_key |
+| follower_id      | integer   | not null, indexed, foreign key |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
 
 * user_id references users
 * follower_id references users
@@ -50,6 +50,7 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
+| body         | string    | not null                       |
 | photo_id     | integer   | not null, indexed, foreign_key |
 | commenter_id | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
@@ -81,28 +82,39 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | category_name | string    | not null                       |
-| photo_id      | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * photo_id references photos
 * index on photo_id
 
-### User Profiles
+### Photo_categories
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| user_id      | integer   | not null, indexed, foreign key |
+| photo_id     | integer   | not null, indexed, foreign key |
+| category_id  | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* photo_id references photos
+* category_id references categories
+* index on photo_id
+* index on category_id
+
+### Gallery_photos
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
 | photo_id     | integer   | not null, indexed, foreign key |
 | gallery_id   | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-* user_id references users
 * photo_id references photos
 * gallery_id references galleries
-* index on user_id
 * index on photo_id
 * index on gallery_id
 
