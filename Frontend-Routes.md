@@ -1,0 +1,27 @@
+* ```Root```
+  * ```App```
+   * ```NavBar```
+   * ```Main Component```
+* ```/```
+  * ```HomeFeed```
+    * ```HomeFeedItem```
+* ```/signup```
+  * ```SessionForm```
+* ```/login```
+  * ```SessionForm```
+* ```/photos```
+  * ```PhotosIndex```
+* ```/photos/new```
+  * ```PhotoForm```
+* ```/photos/edit```
+  * ```PhotoForm```
+* ```/photos/comments/new```
+  * ```CommentForm```
+* ```/photos/comments/edit```
+  * ```CommentForm```
+* ```/galleries```
+  * ```GalleryIndex```
+* ```/galleries/new```
+  * ```GalleryForm```
+* ```/galleries/edit```
+  * ```GalleryForm```
