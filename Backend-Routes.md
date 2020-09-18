@@ -35,8 +35,14 @@ GET / StaticPagesController#root
 * GET /api/galleries/photos - 'sends a request for all photos in the gallery'
 * GET /api/galleries/photo/:id - 'sends a request for an individual photo in the gallery'
 * POST /api/galleries - 'sends a request to make a new gallery'
-* DELETE /api/galleries/photos/:id - 'sends a request to delete a photo from the gallery'
+* DELETE /api/galleries/photos/:id - 'sends a request to remove a photo from the gallery'
 * DELETE /api/galleries/:id - 'sends a request to delete a gallery'
+```
+## Categories
+```
+* GET /api/categories/- 'sends a request for all categories'
+* GET /api/categories/:id - 'sends a request for an individual category and all photos in the category'
+* DELETE /api/categories/:id - 'sends a request to remove a photo from a category'
 ```
 ## Follows
 ```
