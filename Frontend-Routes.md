@@ -13,14 +13,13 @@
   * ```PhotosIndex```
 * ```/photos/new```
   * ```PhotoForm```
+* ```/photos/photoId```
+  * ```PhotoCommentForm```
 * ```/photos/edit```
   * ```PhotoForm```
-* ```/photos/comments/new```
-  * ```CommentForm```
-* ```/photos/comments/edit```
-  * ```CommentForm```
 * ```/galleries```
   * ```GalleryIndex```
+* ```/galleries/galleryId```
 * ```/galleries/new```
   * ```GalleryForm```
 * ```/galleries/edit```
